@@ -1,0 +1,5 @@
+PASS AST ownership, order, cleanup, deep traversal, and escaping
+PASS 31 syntax regression cases
+PASS 32 independent AST shape cases
+PASS command line, I/O and boundary checks
+PASS 12 Graphviz SVG renders including label escaping
