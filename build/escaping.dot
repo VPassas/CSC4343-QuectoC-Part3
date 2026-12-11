@@ -1,0 +1,9 @@
+digraph AST {
+  graph [ordering=out];
+  node [shape=box, fontname="sans-serif"];
+  n0 [label="Program"];
+  n0 -> n1 [label="first"];
+  n0 -> n2 [label="second"];
+  n1 [label="String: quote \"; slash \\; newline \\n; tab \\t; CR \\r; control \\x01"];
+  n2 [label="String: \"]; evil [label=\"injected\"]; // \\N"];
+}
